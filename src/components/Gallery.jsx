@@ -1,15 +1,15 @@
 import bread1 from "../assets/products/bread1.jpg";
 import bread2 from "../assets/products/bread2.jpg";
 import bread3 from "../assets/products/bread3.jpg";
+import cake from "../assets/products/cake.jpg";
+
 
 function Gallery() {
   const galleryImages = [
     bread1,
     bread2,
     bread3,
-    bread1,
-    bread2,
-    bread3,
+    cake,
   ];
 
   return (

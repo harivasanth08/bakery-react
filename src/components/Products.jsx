@@ -3,6 +3,7 @@ import ProductCard from "./ProductCard";
 import bread1 from "../assets/products/bread1.jpg";
 import bread2 from "../assets/products/bread2.jpg";
 import bread3 from "../assets/products/bread3.jpg";
+import cake from "../assets/products/cake.jpg";
 
 function Products() {
   const products = [
@@ -27,11 +28,12 @@ function Products() {
     image: bread3,
     description: "Perfectly chewy and handcrafted daily."
   },
+  
   {
   id: 4,
   name: "Chocolate Cake",
   price: "$12",
-  image: bread1,
+  image: cake,
   description: "Rich chocolate flavor and soft texture."
   }
 
